@@ -1,2 +1,1 @@
-print('Hello beautiful world!')
-print('Hello beautiful world!')
+print('Complicated rework of the code.')
